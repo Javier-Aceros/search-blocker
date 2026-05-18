@@ -1,0 +1,62 @@
+{
+  "manifest_version": 3,
+  "name": "Search Blocker",
+  "version": "0.1.0",
+  "description": "Bloquea búsquedas en Google y YouTube cuando la query coincide con patrones configurables (substring o regex).",
+  "permissions": ["storage"],
+  "content_scripts": [
+    {
+      "matches": [
+        "*://*.google.com/search*",
+        "*://*.google.com.ar/search*",
+        "*://*.google.com.mx/search*",
+        "*://*.google.com.co/search*",
+        "*://*.google.com.pe/search*",
+        "*://*.google.com.ve/search*",
+        "*://*.google.com.uy/search*",
+        "*://*.google.com.bo/search*",
+        "*://*.google.com.py/search*",
+        "*://*.google.com.ec/search*",
+        "*://*.google.com.do/search*",
+        "*://*.google.com.gt/search*",
+        "*://*.google.com.ni/search*",
+        "*://*.google.com.pa/search*",
+        "*://*.google.com.sv/search*",
+        "*://*.google.com.br/search*",
+        "*://*.google.com.au/search*",
+        "*://*.google.cl/search*",
+        "*://*.google.cr/search*",
+        "*://*.google.hn/search*",
+        "*://*.google.es/search*",
+        "*://*.google.pt/search*",
+        "*://*.google.fr/search*",
+        "*://*.google.de/search*",
+        "*://*.google.it/search*",
+        "*://*.google.nl/search*",
+        "*://*.google.be/search*",
+        "*://*.google.ch/search*",
+        "*://*.google.at/search*",
+        "*://*.google.pl/search*",
+        "*://*.google.se/search*",
+        "*://*.google.no/search*",
+        "*://*.google.dk/search*",
+        "*://*.google.fi/search*",
+        "*://*.google.ie/search*",
+        "*://*.google.co.uk/search*",
+        "*://*.google.ca/search*",
+        "*://*.google.co.jp/search*",
+        "*://*.google.co.kr/search*",
+        "*://*.google.co.in/search*",
+        "*://*.youtube.com/*",
+        "*://m.youtube.com/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_start",
+      "all_frames": false
+    }
+  ],
+  "options_ui": {
+    "page": "options.html",
+    "open_in_tab": true
+  }
+}
